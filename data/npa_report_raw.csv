@@ -1,4 +1,4 @@
-File Date,11/16/2026
+File Date,11/23/2026
 NPA_ID,type_of_code,ASSIGNABLE,EXPLANATION,RESERVED,ASSIGNED,ASSIGNMENT_DT,USE,LOCATION,COUNTRY,IN_SERVICE,IN_SERVICE_DT,STATUS,PLANNING_LETTERS,NOTES,OVERLAY,OVERLAY_COMPLEX,PARENT_NPA_ID,SERVICE,TIME_ZONE,AREA_SERVED,MAP,IN_JEOPARDY,RELIEF_PLANNING_IN_PROGRESS,HOME_NPA_LOCAL_CALLS,HOME_NPA_TOLL_CALLS,FOREIGN_NPA_LOCAL_CALLS,FOREIGN_NPA_TOLL_CALLS,PERM_HNPA_LOCAL_CALLS,PERM_HNPA_TOLL_CALLS,PERM_HNPA_FOREIGN_LOCAL_CALLS,DIALING_PLAN_NOTES
 200,Easily Recognizable Code,Yes,,No,No,,N,,,N,,,,,,,,,,,,,No,,,,,,,,
 201,General Purpose Code,Yes,,No,Yes,01-Jan-1947,G,NJ,US,Y,01-Jan-1947,,277,,Yes,201/551,,,E,,277,No,No,10D,10D,1+10D,1+10D,1+10D,1+10D,NA,Calls between the 551 and 201 NPAs may be dialed as 10D. 1+10 digit permissible at service provider discretion.
@@ -36,7 +36,7 @@ NPA_ID,type_of_code,ASSIGNABLE,EXPLANATION,RESERVED,ASSIGNED,ASSIGNMENT_DT,USE,L
 233,Easily Recognizable Code,Yes,,No,No,,N,,,N,,,,,,,,,,,,,No,,,,,,,,
 234,General Purpose Code,Yes,,No,Yes,05-Nov-1999,G,OH,US,Y,30-Oct-2000,,213,,Yes,234/330,330,,E,,213,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,Carriers must provide permissive 1+10D dialing for Foreign NPA Local Calls in areas where they provide optional EAS
 235,General Purpose Code,Yes,,No,Yes,02-May-2022,G,MO,US,Y,24-Mar-2024,,596,,Yes,235/573,573,,C,,596,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10 permissive dialing at service provider discretion
-236,General Purpose Code,Yes,,No,Yes,28-Jul-2011,G,BRITISH COLUMBIA,CANADA,Y,01-Jun-2013,,514  450 428,,Yes,236/250/257/604/672/778,604,,P,,361,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
+236,General Purpose Code,Yes,,No,Yes,28-Jul-2011,G,BRITISH COLUMBIA,CANADA,Y,01-Jun-2013,,514  450 428,,Yes,236/250/257/604/672/778,604,,PM,,361,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 237,General Purpose Code,Yes,,No,No,,G,,,N,,,,,,,,,,,,,No,,,,,,,,
 238,General Purpose Code,Yes,,No,No,,G,,,N,,,,,No,,,,,,,No,No,,,,,,,,
 239,General Purpose Code,Yes,,No,Yes,06-Sep-2001,G,FL,US,Y,11-Mar-2002,,307,,No,,941,,E,,307,No,No,7D,1+10D,10D,1+10D,NA,NA,NA,
@@ -50,14 +50,14 @@ NPA_ID,type_of_code,ASSIGNABLE,EXPLANATION,RESERVED,ASSIGNED,ASSIGNMENT_DT,USE,L
 247,General Purpose Code,Yes,,No,No,,G,,,N,,,,,No,,,,,,,No,No,,,,,,,,
 248,General Purpose Code,Yes,,No,Yes,08-Nov-1996,G,MI,US,Y,10-May-1997,,320 283 227 209 012,,Yes,248/947,810,,E,,283,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 249,General Purpose Code,Yes,,No,Yes,06-Oct-2009,G,ONTARIO,CANADA,Y,19-Mar-2011,,414 398R1 398,,Yes,249/683/705,705,,E,central and northeastern Ontario,414,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
-250,General Purpose Code,Yes,,No,Yes,17-Aug-1995,G,BRITISH COLUMBIA,CANADA,Y,19-Oct-1996,,612 515  450 428 361 IL-95-08-007 IL-96-02-007,,Yes,236/250/257/672/778,604,,P,,612,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
+250,General Purpose Code,Yes,,No,Yes,17-Aug-1995,G,BRITISH COLUMBIA,CANADA,Y,19-Oct-1996,,612 515  450 428 361 IL-95-08-007 IL-96-02-007,,Yes,236/250/257/672/778,604,,PM,,612,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 251,General Purpose Code,Yes,,No,Yes,03-Oct-2000,G,AL,US,Y,18-Jun-2001,,556 544 254,,No,,334,,C,,254,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,Other dialing plans may apply at the discretion of the local service provider. 1+10 digit permissible at service provider discretion.
 252,General Purpose Code,Yes,,No,Yes,27-Feb-1998,G,NC,US,Y,22-Mar-1998,,114 112,,No,,919,,E,,,No,No,7D,1+10D,10D,1+10D,NA,NA,NA,
 253,General Purpose Code,Yes,,No,Yes,31-Oct-1996,G,WA,US,Y,27-Apr-1997,Trigger,492 298 239 019,,No,,206,,P,,,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10-digit dialing permissible at service provider discretion
 254,General Purpose Code,Yes,,No,Yes,22-Jan-1997,G,TX,US,Y,25-May-1997,,556 544 064 034,,No,,817,,C,,,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,"1+10 digit permissible at service provider discretion. "
 255,Easily Recognizable Code,Yes,,No,No,,N,,,N,,,,,,,,,,,,,No,,,,,,,,
 256,General Purpose Code,Yes,,No,Yes,10-Oct-1997,G,AL,US,Y,23-Mar-1998,,389 114 110,,Yes,256/938,205,,C,,389,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10 digit permissible at service provider discretion
-257,General Purpose Code,Yes,,No,Yes,10-May-2023,G,BRITISH COLUMBIA,CANADA,Y,24-May-2025,,612,,Yes,236/250/257/604/672/778,604,,P,,612,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
+257,General Purpose Code,Yes,,No,Yes,10-May-2023,G,BRITISH COLUMBIA,CANADA,Y,24-May-2025,,612,,Yes,236/250/257/604/672/778,604,,PM,,612,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 258,General Purpose Code,Yes,,No,No,,G,,,N,,,,,No,,,,,,,No,No,,,,,,,,
 259,General Purpose Code,Yes,,No,No,,G,,,N,,,,,No,,,,,,,No,No,,,,,,,,
 260,General Purpose Code,Yes,,No,Yes,20-Jun-2001,G,IN,US,Y,15-Jan-2002,,309 296,,No,,219,,E,,309,No,No,7D,1+10D,10D,1+10D,NA,NA,NA,
@@ -472,7 +472,7 @@ NPA_ID,type_of_code,ASSIGNABLE,EXPLANATION,RESERVED,ASSIGNED,ASSIGNMENT_DT,USE,L
 669,General Purpose Code,Yes,,No,Yes,20-Nov-1998,G,CA,US,Y,20-Nov-2012,,430 206 149,,Yes,408/669,408,,P,,430,No,No,1+10D,1+10D,1+10D,1+10D,NA,NA,NA,
 670,General Purpose Code,Yes,,No,Yes,04-Sep-1996,G,CNMI,US,Y,01-Jul-1997,,010,,No,,,,(UTC+10),,,No,No,7D,1+10D,NA,1+10D,NA,NA,NA,
 671,General Purpose Code,Yes,,No,Yes,05-Aug-1996,G,GU,US,Y,01-Jul-1997,,556 544 004,,No,,,,(UTC+10),,,No,No,10D,1+10D,NA,1+10D,1+10D,NA,NA,1+10 digit permissible at service provider discretion.
-672,General Purpose Code,Yes,,No,Yes,28-Jul-2011,G,BRITISH COLUMBIA,CANADA,Y,01-Jun-2013,,612 515 450 428,,Yes,236/250/257/604/672/778,604,,P,,612,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
+672,General Purpose Code,Yes,,No,Yes,28-Jul-2011,G,BRITISH COLUMBIA,CANADA,Y,01-Jun-2013,,612 515 450 428,,Yes,236/250/257/604/672/778,604,,PM,,612,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 673,General Purpose Code,Yes,,Yes,No,,G,,,N,,,,,,,,,,,,,No,,,,,,,,
 674,General Purpose Code,Yes,,No,No,,G,,,N,,,,,No,,,,,,,No,No,,,,,,,,
 675,General Purpose Code,Yes,,No,No,,G,,,N,,,,,No,,,,,,,No,No,,,,,,,,
@@ -578,7 +578,7 @@ NPA_ID,type_of_code,ASSIGNABLE,EXPLANATION,RESERVED,ASSIGNED,ASSIGNMENT_DT,USE,L
 775,General Purpose Code,Yes,,No,Yes,25-Mar-1998,G,NV,US,Y,12-Dec-1998,,556 544 118,,No,,702,,PT/MT only for W Wendover,,,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10 digit permissible at service provider discretion.
 776,General Purpose Code,Yes,,No,No,,G,,,N,,,,,No,,,,,,,No,No,,,,,,,,
 777,Easily Recognizable Code,Yes,,No,No,,N,,,N,,,,,,,,,,,,,No,,,,,,,,
-778,General Purpose Code,Yes,,No,Yes,17-Aug-2000,G,BRITISH COLUMBIA,CANADA,Y,03-Nov-2001,,612 515  450 428 361 246,,Yes,236/250/257/604/672/778,604,,P,,612,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
+778,General Purpose Code,Yes,,No,Yes,17-Aug-2000,G,BRITISH COLUMBIA,CANADA,Y,03-Nov-2001,,612 515  450 428 361 246,,Yes,236/250/257/604/672/778,604,,PM,,612,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 779,General Purpose Code,Yes,,No,Yes,06-Feb-2004,G,IL,US,Y,17-Mar-2007,,354,,Yes,779/815,815,,C,,354,No,No,1+10D,1+10D,1+10D,1+10D,NA,NA,NA,
 780,General Purpose Code,Yes,,No,Yes,02-Sep-1997,G,ALBERTA,CANADA,Y,18-May-1999,,374 364 176 148 084,,Yes,368/403/568/587/780/825,,,M,,,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 781,General Purpose Code,Yes,,No,Yes,16-Jun-1997,G,MA,US,Y,01-Sep-1997,,234 122 104 095 069,,Yes,339/781,617,,E,,234,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10 digit permissible at service provider discretion
@@ -607,7 +607,7 @@ NPA_ID,type_of_code,ASSIGNABLE,EXPLANATION,RESERVED,ASSIGNED,ASSIGNMENT_DT,USE,L
 804,General Purpose Code,Yes,,No,Yes,24-Jun-1973,G,VA,US,Y,24-Jun-1973,,608 556 544 257,,Yes,686/804,,,E,,608,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,"1+10 digit dialing permissible at service provider discretion. "
 805,General Purpose Code,Yes,,No,Yes,01-Jan-1957,G,CA,US,Y,01-Jan-1957,,509,,Yes,805/820,213,,P,,509,No,No,1+10D,1+10D,1+10D,1+10D,NA,NA,NA,
 806,General Purpose Code,Yes,,No,Yes,01-Jan-1957,G,TX,US,Y,01-Jan-1957,,556 544,,No,,,,C,,,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10 digit permissible at service provider discretion.
-807,General Purpose Code,Yes,,No,Yes,01-Jan-1962,G,ONTARIO,CANADA,Y,01-Jan-1962,,,,No,,,,EC,,,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
+807,General Purpose Code,Yes,,No,Yes,01-Jan-1962,G,ONTARIO,CANADA,Y,01-Jan-1962,,,,No,,,,CE,,,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 808,General Purpose Code,Yes,,No,Yes,01-Jan-1957,G,HI,US,Y,01-Jan-1957,,556 544 220,,No,,,,(UTC-10),,,No,No,10D,1+10D,NA,1+10D,1+10D,NA,NA,1+10 digit permissible at service provider discretion.
 809,General Purpose Code,Yes,,No,Yes,01-Jan-1958,G,DOMINICAN REPUBLIC,DOMINICAN REPUBLIC,Y,01-Jan-1958,,387R1 345 338,,Yes,809/829/849,,,A,,,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 810,General Purpose Code,Yes,,No,Yes,23-Nov-1992,G,MI,US,Y,01-Dec-1993,,556 544 282 221 192 178 IL-92-11-022,,No,,313,,E,,,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10 digit permissible at service provider discretion.
@@ -667,7 +667,7 @@ NPA_ID,type_of_code,ASSIGNABLE,EXPLANATION,RESERVED,ASSIGNED,ASSIGNMENT_DT,USE,L
 864,General Purpose Code,Yes,,No,Yes,14-Mar-1995,G,SC,US,Y,03-Dec-1995,,606 IL-95-03-006,,Yes,821/864,803,,E,,606,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10 permissible dialing at service providers discretion
 865,General Purpose Code,Yes,,No,Yes,15-Apr-1999,G,TN,US,Y,01-Nov-1999,,556 544 183,,No,,423,,E,,183,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10 digit permissible at service provider discretion.
 866,Easily Recognizable Code,Yes,,No,Yes,07-Nov-1999,N,NANP AREA,,Y,29-Jul-2000,,197,Toll-free,No,800/888/877/866/855/844/833,800,Toll-Free,E,,,No,No,NA,NA,NA,NA,NA,NA,NA,
-867,General Purpose Code,Yes,,No,Yes,30-Sep-1996,G,NORTHWEST TERRITORIES -YUKON - NUNAVUT,CANADA,Y,21-Oct-1997,,013,,No,,403,,CMP,,,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
+867,General Purpose Code,Yes,,No,Yes,30-Sep-1996,G,NORTHWEST TERRITORIES -YUKON - NUNAVUT,CANADA,Y,21-Oct-1997,,013,,No,,403,,PME,,,No,No,10D,1+10D,10D,1+10D,NA,NA,NA,
 868,General Purpose Code,Yes,,No,Yes,04-Jun-1996,G,TRINIDAD & TOBAGO,TRINIDAD & TOBAGO,Y,01-Jun-1997,,IL-96-06-001,,No,,809,,A,,,No,No,7D,1+10D,NA,1+10D,NA,NA,NA,
 869,General Purpose Code,Yes,,No,Yes,02-Jul-1996,G,ST. KITTS & NEVIS,ST. KITTS & NEVIS,Y,01-Oct-1996,,011 001,,No,,809,,A,,,No,No,7D,1+10D,NA,1+10D,NA,NA,NA,
 870,General Purpose Code,Yes,,No,Yes,22-Jan-1997,G,AR,US,Y,14-Apr-1997,Trigger,604 587 437 400 033,,Yes,327/870,501,,C,,587,No,No,10D,1+10D,10D,1+10D,1+10D,NA,1+10D,1+10 digit dialing for all calls permissible at service provider discretion.
